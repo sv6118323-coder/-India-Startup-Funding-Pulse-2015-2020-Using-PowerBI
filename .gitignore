@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Power BI temp files
+*.pbix.tmp
+*.pbix.lock
+
+# Backup files
+*.bak
+*.old
